@@ -1,0 +1,9 @@
+ma\ac\translator\CORSFilter.class
+ma\ac\translator\TranslatorDTO$TranslationRequest.class
+ma\ac\translator\TranslatorApplication.class
+ma\ac\translator\TranslatorDTO$TranslationResponse.class
+ma\ac\translator\GeminiService.class
+ma\ac\translator\TranslatorDTO$ErrorResponse.class
+ma\ac\translator\TranslatorResource.class
+ma\ac\translator\TranslationException.class
+ma\ac\translator\TranslatorDTO.class

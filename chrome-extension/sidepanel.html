@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darija Translator</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <span class="logo-icon">🌍</span>
+      <div>
+        <h1>Darija Translator</h1>
+        <p class="subtitle">English → Moroccan Arabic</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Source text -->
+    <section class="card">
+      <label for="sourceText">Source Text</label>
+      <textarea
+        id="sourceText"
+        placeholder="Select text on any page and right-click → Translate to Darija, or type here…"
+        rows="5"
+      ></textarea>
+      <div class="actions">
+        <button id="clearBtn" class="btn-secondary">Clear</button>
+        <button id="translateBtn" class="btn-primary">Translate</button>
+      </div>
+    </section>
+
+    <!-- Status / spinner -->
+    <div id="status" class="status hidden"></div>
+
+    <!-- Translation result -->
+    <section class="card result-card hidden" id="resultCard">
+      <label>Darija Translation <span class="lang-badge">العربية المغربية</span></label>
+      <div id="resultText" class="result-text" dir="rtl" lang="ar"></div>
+      <button id="copyBtn" class="btn-ghost">📋 Copy translation</button>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Powered by Google Gemini</span>
+  </footer>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>

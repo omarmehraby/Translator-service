@@ -1,0 +1,20 @@
+# IDE
+.idea/
+.vscode/
+
+# Node
+node_modules/
+.expo/
+*.log
+
+# Logs & Temp Files
+tomee-err.log
+tomee-server.log
+tomee.log
+translator-service/target/apache-tomee/logs/
+translator-service/target/apache-tomee/temp/
+translator-service/target/apache-tomee/work/
+
+# Python
+__pycache__/
+*.pyc
